@@ -30,8 +30,7 @@
 .paper-row span,
 .paper-row em {
   color: var(--quiet);
-  font-family:
-    "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.78rem;
   font-style: normal;
   font-weight: 850;
@@ -123,21 +122,6 @@
 [data-reveal].is-visible {
   opacity: 1;
   transform: translateY(0);
-}
-
-.project-card:nth-child(2),
-.skill-block:nth-child(2) {
-  transition-delay: 80ms;
-}
-
-.project-card:nth-child(3),
-.skill-block:nth-child(3) {
-  transition-delay: 150ms;
-}
-
-.project-card:nth-child(4),
-.skill-block:nth-child(4) {
-  transition-delay: 220ms;
 }
 
 @media (hover: hover) and (pointer: fine) {

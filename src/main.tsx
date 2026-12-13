@@ -4,6 +4,8 @@ import App from "./App";
 import { portfolioContentByLocale } from "./content";
 import { assertContentParity, assertValidContent } from "./content/validate";
 import { applyDocumentMetadata, resolveInitialLocale } from "./locale";
+import "@fontsource-variable/inter";
+import "@fontsource-variable/jetbrains-mono";
 import "./styles.css";
 import { projectVisualKeys } from "./visuals/registry";
 

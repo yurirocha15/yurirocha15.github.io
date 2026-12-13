@@ -13,7 +13,6 @@ export function PublicationList({ items }: PublicationListProps) {
           href={paper.href}
           key={paper.id}
           data-content-id={paper.id}
-          data-reveal
         >
           <span>{paper.year}</span>
           <strong>{paper.title}</strong>
@@ -36,7 +35,6 @@ export function AwardList({ items }: AwardListProps) {
           className="paper-row award-row"
           key={award.id}
           data-content-id={award.id}
-          data-reveal
         >
           <span>{award.year}</span>
           <strong>{award.title}</strong>

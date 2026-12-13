@@ -10,7 +10,7 @@ export function SkillsGrid({ groups, labels }: SkillsGridProps) {
   return (
     <div className="skills-grid section-content">
       {groups.map((group) => (
-        <article className="skill-block" key={group.id} data-reveal data-content-id={group.id}>
+        <article className="skill-block" key={group.id} data-content-id={group.id}>
           <h3>{group.title}</h3>
           <TagList
             items={group.items}
@@ -30,7 +30,7 @@ type LanguageListProps = {
 
 export function LanguageList({ languages, label }: LanguageListProps) {
   return (
-    <div className="section-content language-panel" data-reveal>
+    <div className="section-content language-panel">
       <TagList
         items={languages.map((language) => `${language.flag} ${language.name}`)}
         className="language-tags"

@@ -15,7 +15,6 @@ export function ProjectCard({ project, labels, visualLabels }: ProjectCardProps)
       data-content-id={project.id}
       data-project-layout={project.layout}
       data-visual-key={project.visual}
-      data-reveal
     >
       <ProjectVisual kind={project.visual} labels={visualLabels} />
       <div className="project-copy">
@@ -81,7 +80,7 @@ export function Contributions({ contributions, labels }: ContributionsProps) {
 
   return (
     <div className="open-source-contributions" aria-labelledby="contributions-title">
-      <div className="contribution-header" data-reveal>
+      <div className="contribution-header">
         <div>
           <p className="eyebrow">{labels.publicPullRequests}</p>
           <h3 id="contributions-title">{labels.contributionsTitle}</h3>
@@ -97,7 +96,6 @@ export function Contributions({ contributions, labels }: ContributionsProps) {
             className="contribution-row"
             key={contribution.id}
             data-content-id={contribution.id}
-            data-reveal
           >
             <div className="contribution-source">
               <strong>{contribution.repository}</strong>

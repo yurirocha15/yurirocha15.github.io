@@ -15,8 +15,7 @@
 .smart-frame-loading::after {
   color: var(--quiet);
   content: "loading 3D model";
-  font-family:
-    "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.72rem;
   font-weight: 850;
   left: 18px;

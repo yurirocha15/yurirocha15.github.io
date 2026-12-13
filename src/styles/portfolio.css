@@ -149,8 +149,7 @@ h1 {
 
 .board-header span {
   color: var(--quiet);
-  font-family:
-    "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.72rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -181,8 +180,7 @@ h1 {
 .robot-scene-fallback::after {
   color: var(--quiet);
   content: "loading robot cell";
-  font-family:
-    "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.75rem;
   font-weight: 850;
   left: 18px;
@@ -275,8 +273,7 @@ h1 {
 
 .board-metrics dd {
   color: var(--ink);
-  font-family:
-    "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.9rem;
   font-weight: 800;
   margin: 0;
@@ -427,8 +424,7 @@ h1 {
 .timeline-period {
   align-self: start;
   color: var(--quiet);
-  font-family:
-    "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.82rem;
   font-weight: 850;
   grid-column: 2;
@@ -485,7 +481,7 @@ h1 {
   border: 1px solid color-mix(in srgb, var(--olive) 50%, var(--line));
   border-radius: 3px;
   color: var(--olive-2);
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.68rem;
   font-weight: 850;
   line-height: 1.2;
@@ -569,7 +565,7 @@ h1 {
 
 .contribution-summary span {
   color: var(--quiet);
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.7rem;
   font-weight: 800;
   white-space: nowrap;
@@ -606,7 +602,7 @@ h1 {
 }
 
 .contribution-source strong {
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.78rem;
   overflow-wrap: anywhere;
 }

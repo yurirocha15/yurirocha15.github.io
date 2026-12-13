@@ -802,6 +802,27 @@
   }
 }
 
+/* On phones and touch screens, every link outside running text is at least 44px tall. The
+   underline moves from a border to text-decoration so it stays under the text in the taller box. */
+@media (max-width: 720px), (pointer: coarse) {
+  .text-links a,
+  .contribution-source a,
+  .footer-email,
+  .skip-link {
+    align-items: center;
+    display: inline-flex;
+    min-height: 44px;
+  }
+
+  .text-links a,
+  .contribution-source a {
+    border-bottom: 0;
+    padding-bottom: 0;
+    text-decoration: underline 2px var(--yellow);
+    text-underline-offset: 5px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

@@ -21,6 +21,8 @@
     "check": "npm run lint && npm run test:coverage && npm run build && npm run test:e2e"
   },
   "dependencies": {
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "three": "^0.185.1",

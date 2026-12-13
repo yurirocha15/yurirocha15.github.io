@@ -246,7 +246,7 @@
 
 .platform-toolbar span {
   color: var(--yellow);
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.46rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -303,7 +303,7 @@
 .deployment-heading span,
 .deployment-table__header span {
   color: var(--quiet);
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.46rem;
   font-weight: 850;
   text-transform: uppercase;
@@ -371,7 +371,7 @@
 }
 
 .deployment-row > strong {
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.57rem;
   overflow-wrap: anywhere;
 }
@@ -406,7 +406,7 @@
 
 .deployment-replicas strong,
 .deployment-state {
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.48rem;
   font-weight: 850;
   white-space: nowrap;
@@ -625,7 +625,7 @@
 .visual-panel-title span,
 .mcp-flow span {
   color: var(--quiet);
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.45rem;
   font-weight: 850;
   text-transform: uppercase;
@@ -773,14 +773,14 @@
 }
 
 .topic-terminal__header strong {
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.68rem;
 }
 
 .topic-scope span,
 .topic-metric small {
   color: var(--quiet);
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.43rem;
   font-weight: 850;
   text-transform: uppercase;
@@ -831,7 +831,7 @@
 }
 
 .topic-metric > div span {
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.47rem;
   white-space: nowrap;
 }
@@ -867,7 +867,7 @@
 
 .topic-sources span {
   border: 1px solid var(--line-strong);
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.39rem;
   font-weight: 850;
   padding: 2px 4px;
@@ -914,7 +914,7 @@
 
 .kims-sim-toolbar span {
   color: var(--yellow);
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.48rem;
   font-weight: 850;
   text-align: right;
@@ -1149,7 +1149,7 @@
   animation: repoFile 2.6s ease-in-out infinite;
   border-bottom: 1px solid var(--line-strong);
   color: var(--olive-2);
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-family: var(--font-mono);
   font-size: 0.46rem;
   font-weight: 850;
   overflow: hidden;

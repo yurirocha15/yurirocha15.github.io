@@ -13,7 +13,7 @@ export function SectionFrame({ section, children }: SectionFrameProps) {
       id={section.id}
       data-section-tone={section.tone}
     >
-      <div className="section-label" data-reveal>
+      <div className="section-label">
         <h2 className="section-heading">{section.title}</h2>
       </div>
       {children}

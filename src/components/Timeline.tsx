@@ -10,7 +10,7 @@ export function Timeline({ items, labels }: TimelineProps) {
   return (
     <div className="timeline section-content">
       {items.map((item) => (
-        <article className="timeline-item" key={item.id} data-reveal data-content-id={item.id}>
+        <article className="timeline-item" key={item.id} data-content-id={item.id}>
           <div className="timeline-period">{item.period}</div>
           <div className="timeline-body">
             <p className="role">{item.role}</p>
